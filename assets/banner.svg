@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-label="AeroSafe UAV Emergency Landing Zone Detection">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#240810" />
+      <stop offset="55%" stop-color="#4A1622" />
+      <stop offset="100%" stop-color="#2D0B15" />
+    </linearGradient>
+    <linearGradient id="sweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1EC888" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#1EC888" stop-opacity="0.02" />
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1EC888" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#1EC888" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#F2D7D3" stroke-width="0.6" stroke-opacity="0.07" />
+    </pattern>
+  </defs>
+
+  
+  <rect x="0" y="0" width="1200" height="340" rx="18" fill="url(#bg)" />
+  <rect x="0" y="0" width="1200" height="340" rx="18" fill="url(#grid)" />
+  <circle cx="980" cy="170" r="165" fill="url(#glow)" />
+
+  
+  <rect x="0" y="334" width="1200" height="6" rx="3" fill="#1EC888" />
+
+  
+  <g fill="none" stroke="#1EC888" stroke-width="2.5" stroke-opacity="0.85">
+    <path d="M 24 52 L 24 24 L 52 24" />
+    <path d="M 1148 24 L 1176 24 L 1176 52" />
+    <path d="M 24 288 L 24 316 L 52 316" />
+    <path d="M 1148 316 L 1176 316 L 1176 288" />
+  </g>
+
+  
+  <rect x="64" y="48" width="268" height="28" rx="14" fill="#1EC888" fill-opacity="0.14" stroke="#1EC888" stroke-width="1.2" />
+  <circle cx="84" cy="62" r="4.5" fill="#1EC888">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite" />
+  </circle>
+  <text x="100" y="66.5" font-family="&#39;Consolas&#39;,&#39;Courier New&#39;,monospace" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#1EC888">FLIGHT HUD  •  SAFE TO LAND</text>
+
+  
+  <text x="64" y="150" font-family="&#39;Segoe UI&#39;,system-ui,-apple-system,sans-serif" font-size="68" font-weight="900" letter-spacing="2" fill="#FFFFFF">AEROSAFE UAV</text>
+  <text x="66" y="186" font-family="&#39;Segoe UI&#39;,system-ui,-apple-system,sans-serif" font-size="17" font-weight="700" letter-spacing="4.6" fill="#F2D7D3">EMERGENCY LANDING ZONE DETECTION</text>
+
+  <line x1="66" y1="209" x2="620" y2="209" stroke="#1EC888" stroke-width="1.4" stroke-opacity="0.55" />
+  <text x="66" y="237" font-family="&#39;Segoe UI&#39;,system-ui,-apple-system,sans-serif" font-size="15" font-weight="500" fill="#F2D7D3" fill-opacity="0.9">4× Super-Resolution  →  UNet++ Segmentation  →  Distance Transform</text>
+
+  
+  <g font-family="&#39;Consolas&#39;,&#39;Courier New&#39;,monospace" font-size="12" font-weight="700" text-anchor="middle">
+    <rect x="66" y="264" width="136" height="32" rx="6" fill="#2A0B13" stroke="#1EC888" stroke-width="1" stroke-opacity="0.7" />
+    <text x="134" y="284.5" fill="#FFFFFF">IoU  <tspan fill="#1EC888">67.32%</tspan></text>
+
+    <rect x="216" y="264" width="152" height="32" rx="6" fill="#2A0B13" stroke="#1EC888" stroke-width="1" stroke-opacity="0.7" />
+    <text x="292" y="284.5" fill="#FFFFFF">PSNR  <tspan fill="#1EC888">24.76 dB</tspan></text>
+
+    <rect x="382" y="264" width="142" height="32" rx="6" fill="#2A0B13" stroke="#1EC888" stroke-width="1" stroke-opacity="0.7" />
+    <text x="453" y="284.5" fill="#FFFFFF">SSIM  <tspan fill="#1EC888">0.7144</tspan></text>
+
+    <rect x="538" y="264" width="138" height="32" rx="6" fill="#2A0B13" stroke="#F2D7D3" stroke-width="1" stroke-opacity="0.35" />
+    <text x="607" y="284.5" fill="#F2D7D3">400 FRAMES</text>
+  </g>
+
+  
+  <text x="980" y="34" text-anchor="middle" font-family="&#39;Consolas&#39;,&#39;Courier New&#39;,monospace" font-size="11" font-weight="700" letter-spacing="1.8" fill="#1EC888">TARGET LOCKED  •  (117, 113)</text>
+
+  <circle cx="980" cy="170" r="122" fill="none" stroke="#F2D7D3" stroke-width="1.2" stroke-opacity="0.24" stroke-dasharray="6 8" />
+  <circle cx="980" cy="170" r="96" fill="none" stroke="#1EC888" stroke-width="1.4" stroke-opacity="0.4" />
+
+  
+  <circle cx="980" cy="170" r="68" fill="none" stroke="#1EC888" stroke-width="2">
+    <animate attributeName="r" values="68;122" dur="2.8s" repeatCount="indefinite" />
+    <animate attributeName="opacity" values="0.75;0" dur="2.8s" repeatCount="indefinite" />
+  </circle>
+
+  
+  <g>
+    <path d="M 980 170 L 980 74 A 96 96 0 0 1 1047.88 102.12 Z" fill="url(#sweep)" />
+    <line x1="980" y1="170" x2="980" y2="74" stroke="#1EC888" stroke-width="1.8" stroke-opacity="0.85" />
+    <animateTransform attributeName="transform" type="rotate" from="0 980 170" to="360 980 170" dur="5s" repeatCount="indefinite" />
+  </g>
+
+  
+  <circle cx="980" cy="170" r="68" fill="#1EC888" fill-opacity="0.13" stroke="#1EC888" stroke-width="2.5" />
+  <g stroke="#1EC888" stroke-width="2.2" stroke-linecap="round">
+    <line x1="965" y1="170" x2="995" y2="170" />
+    <line x1="980" y1="155" x2="980" y2="185" />
+  </g>
+  <circle cx="980" cy="170" r="3" fill="#FFFFFF" />
+
+  <text x="980" y="210" text-anchor="middle" font-family="&#39;Consolas&#39;,&#39;Courier New&#39;,monospace" font-size="11.5" font-weight="700" fill="#1EC888">R = 103 px</text>
+  <text x="980" y="316" text-anchor="middle" font-family="&#39;Consolas&#39;,&#39;Courier New&#39;,monospace" font-size="11" letter-spacing="1.4" fill="#F2D7D3" fill-opacity="0.85">MAX RADIUS: 103 px  •  AREA: 87.5%</text>
+</svg>
