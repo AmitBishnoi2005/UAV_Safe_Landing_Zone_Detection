@@ -1,0 +1,2 @@
+dataset 1 - UAVid Dataset --- https://www.kaggle.com/datasets/dasmehdixtr/uavid-v1
+dataset 2 - Aerial Semantic Segmentation Drone Dataset --- https://www.kaggle.com/datasets/bulentsiyah/semantic-drone-dataset
