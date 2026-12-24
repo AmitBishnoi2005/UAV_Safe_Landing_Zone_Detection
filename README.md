@@ -20,7 +20,7 @@
 
 ---
 
-### Mission Telemetry (Frame `000.jpg`)
+### Mission Telemetry 
 
 | Decision | Max Safe Radius | Landing Coordinates | Safe Area Ratio | 2D DFT Sharpness |
 | :---: | :---: | :---: | :---: | :---: |
